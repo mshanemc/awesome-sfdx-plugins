@@ -172,6 +172,10 @@ With this plugin, you can now create a dedicated QCP folder within your reposito
 
     List Apex tests for your CI/CD pipeline.
 
+-   [apex-tests-git-delta](https://github.com/mcarvin8/apex-tests-git-delt) ([@mcarvin8](https://github.com/mcarvin8))
+
+    Determine Apex tests for incremental Salesforce deployments using git commit messages.
+
 ## Not plugins, but useful
 
 -   [yo-sfdx-commands-generator](https://github.com/vyuvalv/yo-sfdx-commands-generator) (Yuval Vardi) [](https://github.com/vyuvalv)
