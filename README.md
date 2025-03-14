@@ -158,7 +158,7 @@ With this plugin, you can now create a dedicated QCP folder within your reposito
 
 -   [sf-decomposer](https://github.com/mcarvin8/sf-decomposer) ([@mcarvin8](https://github.com/mcarvin8))
 
-    Break down large Salesforce metadata files (XML) into smaller, more manageable files (XML/JSON/JSON5s/YAML) for version control and then recreate deployment-compatible files.
+    Break down large Salesforce metadata files (XML) into smaller, more manageable files (XML/JSON/JSON5/YAML) for version control and then recreate deployment-compatible files.
 
 -   [apex-code-coverage-transformer](https://github.com/mcarvin8/apex-code-coverage-transformer) ([@mcarvin8](https://github.com/mcarvin8))
 
