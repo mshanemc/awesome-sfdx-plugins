@@ -162,11 +162,11 @@ With this plugin, you can now create a dedicated QCP folder within your reposito
 
 -   [apex-code-coverage-transformer](https://github.com/mcarvin8/apex-code-coverage-transformer) ([@mcarvin8](https://github.com/mcarvin8))
 
-    Transform code coverage JSON files from the Salesforce CLI into SonarQube, Cobertura, or Clover format.
+    Transform Salesforce Apex code coverage JSONs created during deployments and test runs into other formats accepted by SonarQube, GitHub, GitLab, Azure, Bitbucket, etc.
 
 -   [sf-package-combiner](https://github.com/mcarvin8/sf-package-combiner) ([@mcarvin8](https://github.com/mcarvin8))
 
-    Combine multiple manifest files (package.xml) into 1 for deployments.
+    Combine multiple package.xml files into 1 manifest for deployments.
 
 -   [apex-tests-list](https://github.com/renatoliveira/apex-test-list) ([@renatoliveira](https://github.com/renatoliveira))
 
