@@ -168,6 +168,10 @@ With this plugin, you can now create a dedicated QCP folder within your reposito
 
     Combine multiple package.xml files into 1 manifest for deployments.
 
+-   [sf-package-list](https://github.com/mcarvin8/sf-package-list) ([@mcarvin8](https://github.com/mcarvin8))
+
+    Convert a package.xml into list format.
+
 -   [apex-tests-list](https://github.com/renatoliveira/apex-test-list) ([@renatoliveira](https://github.com/renatoliveira))
 
     List Apex tests for your CI/CD pipeline.
