@@ -152,7 +152,7 @@ With this plugin, you can now create a dedicated QCP folder within your reposito
 
     Pinpoint deviations from Industry Best Practices in Salesforce Flows, ensuring standards of business automation excellence.
 
--   [sfdx-git-delta]([https://github.com/Lightning-Flow-Scanner/lightning-flow-scanner-sfdx](https://github.com/scolladon/sfdx-git-delta)) ([@scolladon](https://github.com/scolladon))
+-   [sfdx-git-delta](https://github.com/scolladon/sfdx-git-delta) ([@scolladon](https://github.com/scolladon))
 
     SFDX plugin to generate Incremental Salesforce deployments manifests and artifacts.
 
