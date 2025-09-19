@@ -156,6 +156,10 @@ With this plugin, you can now create a dedicated QCP folder within your reposito
 
     SFDX plugin to generate Incremental Salesforce deployments manifests and artifacts.
 
+-   [sf-plugin-metadata-coverage](https://github.com/amtrack/sf-plugin-metadata-coverage) (Matthias Rolke [@amtrack](https://github.com/amtrack))
+
+    Quickly check if the metadata types in your source directory or package.xml are supported in 1GP, 2GP, Unlocked Packaging and more. This plugin uses the Metadata Coverage Report across different API versions.
+
 ## Not plugins, but useful
 
 -   [yo-sfdx-commands-generator](https://github.com/vyuvalv/yo-sfdx-commands-generator) (Yuval Vardi) [](https://github.com/vyuvalv)
