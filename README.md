@@ -148,11 +148,11 @@ With this plugin, you can now create a dedicated QCP folder within your reposito
 
     Various commands including automatic generation of Apex Trigger frameworks. Create custom templates to quickly create standardized triggers, handler classes, test classes, and fields for a given Salesforce object. Also, display differences between source tracked org and local project.
 
--   [lightning-flow-scanner](https://github.com/Lightning-Flow-Scanner/lightning-flow-scanner-sfdx) ([Lightning Flow Scanner Group](https://github.com/Lightning-Flow-Scanner))
+-   [lightning-flow-scanner](https://github.com/Flow-Scanner/lightning-flow-scanner-cli) ([Flow Scanner Group](https://github.com/Flow-Scanner))
 
-    Pinpoint deviations from Industry Best Practices in Salesforce Flows, ensuring standards of business automation excellence.
+  Salesforce CLI Plugin designed to proactively enforce secure and maintainable Salesforce Flows. It detects unsafe running contexts, hardcoded IDs, unhandled nulls, inefficient database operations and more, helping teams ensure their automations are safe and reliable.
 
--   [sfdx-git-delta]([https://github.com/Lightning-Flow-Scanner/lightning-flow-scanner-sfdx](https://github.com/scolladon/sfdx-git-delta)) ([@scolladon](https://github.com/scolladon))
+-   [sfdx-git-delta]([https://github.com/scolladon/sfdx-git-delta](https://github.com/scolladon/sfdx-git-delta)) ([@scolladon](https://github.com/scolladon))
 
     SFDX plugin to generate Incremental Salesforce deployments manifests and artifacts.
 
